@@ -22241,61 +22241,18 @@
                     "duration": {
                         "type": "hour",
                         "amount": 1
-                    },
-                    "concentration": true
+                    }
                 }
             ],
             "entries": [
-                "You touch a creature and bestow upon it a magical enhancement. Choose one of the following effects; the target gains that effect until the spell ends.",
-                {
-                    "type": "entries",
-                    "name": "Bear's Endurance",
-                    "entries": [
-                        "The target has {@variantrule Advantage|Ishiir} on Constitution {@variantrule Ability Check|Ishiir|checks}. It also gains {@dice 2d6} temporary hit points, which are lost when the spell ends."
-                    ]
-                },
-                {
-                    "type": "entries",
-                    "name": "Bull's Strength",
-                    "entries": [
-                        "The target has {@variantrule Advantage|Ishiir} on strength {@variantrule Ability Check|Ishiir|checks}, and his or her carrying capacity doubles."
-                    ]
-                },
-                {
-                    "type": "entries",
-                    "name": "Cat's Grace",
-                    "entries": [
-                        "The target has {@variantrule Advantage|Ishiir} on Dexterity {@variantrule Ability Check|Ishiir|checks}. It also doesn't take damage from falling 20 feet or less if it isn't {@condition Incapacitated|Ishiir}."
-                    ]
-                },
-                {
-                    "type": "entries",
-                    "name": "Eagle's Splendor",
-                    "entries": [
-                        "The target has {@variantrule Advantage|Ishiir} on Charisma {@variantrule Ability Check|Ishiir|checks}."
-                    ]
-                },
-                {
-                    "type": "entries",
-                    "name": "Fox's Cunning",
-                    "entries": [
-                        "The target has {@variantrule Advantage|Ishiir} on Intelligence {@variantrule Ability Check|Ishiir|checks}."
-                    ]
-                },
-                {
-                    "type": "entries",
-                    "name": "Owl's Wisdom",
-                    "entries": [
-                        "The target has {@variantrule Advantage|Ishiir} on Wisdom {@variantrule Ability Check|Ishiir|checks}."
-                    ]
-                }
+                "You touch a creature and choose Strength, Dexterity, Intelligence, Wisdom, or Charisma. For the duration, the target has {@variantrule Advantage|Ishiir} on ability checks using the chosen ability."
             ],
             "entriesHigherLevel": [
                 {
                     "type": "entries",
                     "name": "At Higher Levels",
                     "entries": [
-                        "When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd."
+                        "You can target one additional creature for each spell slot level above 2. You can choose a different ability for each target."
                     ]
                 }
             ],
