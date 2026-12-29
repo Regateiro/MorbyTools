@@ -565,7 +565,6 @@
             "classFeatures": [
                 "Bardic Inspiration|Bard|Ishiir|1",
                 "Spellcasting|Bard|Ishiir|1",
-                "Spell Versatility|Bard|Ishiir|1",
                 "Jack of All Trades|Bard|Ishiir|2",
                 "Song of Rest|Bard|Ishiir|2",
                 "Magical Inspiration|Bard|Ishiir|2",
@@ -640,17 +639,6 @@
             ]
         },
         {
-            "name": "Spell Versatility",
-            "source": "Ishiir",
-            "page": 1,
-            "className": "Bard",
-            "classSource": "Ishiir",
-            "level": 1,
-            "entries": [
-                "Whenever you finish a {@variantrule Long Rest|Ishiir}, you can replace one spell you learned from this Spellcasting feature with another spell from the bard spell list. The new spell must be the same level as the spell you replace."
-            ]
-        },
-        {
             "name": "Spellcasting",
             "source": "Ishiir",
             "page": 1,
@@ -688,7 +676,7 @@
                     "type": "entries",
                     "name": "Changing Your Prepared Spells.",
                     "entries": [
-                        "Whenever you gain a Bard level, you can replace one spell on your list with another Bard spell for which you have spell slots."
+                        "Whenever you finish a {@variantrule Long Rest|Ishiir}, you can replace one spell you learned from this Spellcasting feature with another spell from the bard spell list. The new spell must be the same level as the spell you replace."
                     ]
                 },
                 {
